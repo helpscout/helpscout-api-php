@@ -1,5 +1,20 @@
 # Help Scout API PHP Client
 
+> [!WARNING]
+> **This SDK will be retired on January 31, 2027.**
+>
+> After that date we will no longer maintain this PHP client. We will not release new features, bug fixes, or security updates.
+>
+> **What replaces it:** We are preparing an OpenAPI specification for the Help Scout API. You will be able to use it to generate a client in PHP or any other language. We will publish it before January 31, 2027, and add the link here.
+>
+> **What this means for you:**
+> - The Help Scout API itself is not changing. Your existing integration will keep working.
+> - Existing versions of this package will stay available on Packagist.
+> - Until January 31, 2027, we will fix only critical bugs and security issues in this SDK.
+> - After the specification is published, plan to move to a generated client or to direct API calls, because this SDK will not receive security updates after retirement.
+>
+> Questions? Contact us at [help@helpscout.com](mailto:help@helpscout.com).
+
 [![Build Status](https://travis-ci.org/helpscout/helpscout-api-php.svg?branch=master)](https://travis-ci.com/helpscout/helpscout-api-php)
 [![Maintainability](https://api.codeclimate.com/v1/badges/73d6bfd2fddd8483f8c8/maintainability)](https://codeclimate.com/repos/5c19426f34451a02c4000cab/maintainability)
 [![Test Coverage](https://api.codeclimate.com/v1/badges/73d6bfd2fddd8483f8c8/test_coverage)](https://codeclimate.com/repos/5c19426f34451a02c4000cab/test_coverage)
